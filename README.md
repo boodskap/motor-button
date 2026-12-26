@@ -22,7 +22,7 @@ The remote is 107 × 42 × 32 mm and weighs about 120 g.
 
 People who walk to a pump, fan or blower only to press a button, or who climb down from the tank to stop it. It goes in a pocket, or into a cradle on the wall.
 
-It is an extra for a motor that already has one of our motor units, such as the [motor starter add-on](https://github.com/boodskap/motor-starter-addon). It also needs the [LoRa Receiver](https://github.com/boodskap/lora-receiver), in its newest version. Older ones let the lights rely on news that is up to 15 seconds old. One remote works one motor. A motor can have several remotes.
+It is an extra for a motor that already has one of our motor units, such as the [motor starter add-on](https://github.com/boodskap/motor-starter-addon), with the program of commit `3c4dbb5` (26 December 2026) or later. It also needs the [LoRa Receiver](https://github.com/boodskap/lora-receiver), commit `9d10209` or later. With older programs in either, OFF can shine wrongly. One remote works one motor. A motor can have several remotes.
 
 ## What it does
 
@@ -245,7 +245,7 @@ With 85% of 1800 mAh that is about 15 months. If the boards draw twice as much a
 ## Limits and cautions
 
 - **Not an emergency stop.** See the top of this page.
-- **A welded contactor.** If one pole of the starter's contactor sticks and its small contact opens all the same, the [motor starter add-on](https://github.com/boodskap/motor-starter-addon) needs 3 seconds to notice the current, and without a current clamp it can't notice at all. In that time OFF can shine although the motor still has power. So look or listen at the motor when it matters, and keep to the isolator rule at the top of this page.
+- **A motor unit without a current clamp.** If one pole of the starter's contactor sticks and its small contact opens all the same, only the clamp shows that current still flows. Without a clamp, or below about 1 A, OFF would shine although the motor still has power. So fit the clamp, and keep to the isolator rule at the top of this page.
 - **Home receiver only.** Over LoRaWAN the remote can report, but it cannot work the motor: every press shows CHECK. [`lorawan/payload_formatter.js`](lorawan/payload_formatter.js) is for the reports.
 - **The receiver has to be on.** The remote never talks to the motor unit itself. Give the receiver a power supply that stays on.
 - **Several people.** A second remote, the page, a rule or somebody at the motor can start or stop the motor a moment after your light went out. The light shows how it was, for a few seconds only.
