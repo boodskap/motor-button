@@ -136,6 +136,8 @@ The pictures of the board are [at the top of this page](#motor-button).
 > [!IMPORTANT]
 > This board has been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review it before you order it.
 
+**Try its shape on paper first.** Print the [paper template](hardware/pcb/fabrication/motor_button_paper_template.pdf) on A4 at 100 % ("Actual size"), check its rulers, stick it on card, cut it out and lay it in the printed case. It shows the outline, the screw holes and the height, not the circuit. Order version 0.2 or later: version 0.1 had almost no room at two corners of the case.
+
 | In [`hardware/pcb`](hardware/pcb) | For |
 |---|---|
 | `motor_button.kicad_pro`, `.kicad_sch`, `.kicad_pcb` | Changing it in KiCad 9 |
@@ -175,7 +177,7 @@ You don't change `LINK_KEY` for this product. It isn't used. **While the Serial 
 3. Set each switch on a bridge, with its stem in the button's square hole, and screw each bridge to its four posts. Turn the words upright, with the lights at the top. Each button should click wherever you press it, and come back up.
 4. Push the LEDs into their holes from below: green at RUNS, yellow at OFF, red at CHECK. Fix each with a drop of glue, bend the legs flat and insulate them.
 5. **Check the wires against the names on the board, and STOP against START twice.**
-6. Lay the board on its posts with the USB socket in its opening, and fix it with two **M2 × 5 mm** screws. Longer ones can come through the floor. Try a cable now.
+6. Hold the side with the BATTERY plug up a little, push the other edge under the two small hooks at the end wall, and lower the board onto its posts, with the USB socket in its opening. Fix it with two **M2 × 5 mm** screws. Longer ones can come through the floor. Try a cable now.
 7. Stick the battery flat on the floor at the other end with foam tape. The low fence keeps it off the board. Never press, bend or pierce it.
 8. Stick the antenna flat on a long wall, above the level of the battery and clear of the bridges.
 9. Plug in the battery and close the lid with the six side screws. Check that no wire is caught between a bridge and the battery.

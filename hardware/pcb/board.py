@@ -1,7 +1,7 @@
 """Motor button board for its own case. x and y are the case's own (middle of the case = 0, 0)."""
 from boardkit import Board, run
-b = Board("motor_button", "Motor button board", date="2026-12-26",
-          outline=[(5.2, -18.6), (51.2, -18.6, 2.0), (51.2, 18.6, 2.0), (5.2, 18.6)],
+b = Board("motor_button", "Motor button board", version="0.2", date="2026-12-26",
+          outline=[(5.2, -18.6), (51.2, -18.6, 2.4), (51.2, 18.6, 2.4), (5.2, 18.6)],
           holes=[(8.2, 15.6, 2.2), (8.2, -15.6, 2.2)],
           notes=["Pins as in motor_button.ino: D0 STOP and D6 START, switches to GND (pull-ups inside the XIAO). D7 takes over what the 74HC595 got on the radio's SPI wires.",
                  "Meant to go dark if the program hangs: the 74HC595's outputs are only on while D7 keeps pulsing. If the program hangs, C5 empties through R4, Q2 lets go of OE, and R3 switches everything off within about 0.4 s."])
