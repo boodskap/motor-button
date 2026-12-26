@@ -8,6 +8,10 @@ A battery remote with a START and a STOP button for a motor, by LoRa radio. Its 
 
 The remote is 107 × 42 × 32 mm and weighs about 120 g.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 > [!IMPORTANT]
 > This is a first prototype. The program compiles and is tested on a computer against a pretend receiver and motor, but nothing has been printed, wired or run on real boards or a real motor yet. Have someone qualified check the design, the circuit board and the wiring before you use it.
 
@@ -127,9 +131,7 @@ This product needs its circuit board, and we give no hand-wired version. The par
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#motor-button).
 
 > [!IMPORTANT]
 > This board has been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review it before you order it.
