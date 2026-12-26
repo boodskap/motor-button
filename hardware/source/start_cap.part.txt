@@ -1,0 +1,27 @@
+partdown 3
+part "Start button" {
+  material "PETG"
+  color "#4f9a5f"
+  made by print(walls: 4, infill: 40, layer: 0.16 mm)
+  or made by print(walls: 4, infill: 40, layer: 0.16 mm), material "ASA"
+  param d = 20 mm in 16..20 mm "Diameter"
+  // rough: the usual square stem of a 12 x 12 x 7.3 mm switch. Measure yours.
+  param stem = 4 mm in 3..5 mm "Hole for the switch's square stem"
+  // Rim that stays under the lid. Pressed at its edge, the cap tips on the far side of it
+  sketch rim_plan on xy { rim = circle(d: d + 3.4 mm) }
+  rim = extrude(rim_plan, 1.4 mm)
+  // why: level with the lid, so that nothing that leans on the remote can press it
+  sketch knob_plan on xy { knob = circle(d: d) }
+  knob = extrude(knob_plan, 3.9 mm)
+  soft = fillet(edges(knob.top, knob.sides), 0.5 mm)
+  sketch socket_plan on rim.bottom { socket = rect(stem, stem) }
+  socket = cut(socket_plan, depth: 2.5 mm)
+  // Sunk word, read with the lights at the top
+  sketch word_plan on knob.top {
+    line = text("START", height: 3.8 mm, font: bold, at: [0, -1.9 mm], align: center)
+    word = turn(line, -90 deg)
+  }
+  word = cut(word_plan, depth: 0.5 mm)
+  frame foot = place(origin: [0, 0, 2.5 mm], z: [0, 0, 1])
+  frame print_bed = place(rim.bottom, at: [7 mm, 0])
+}

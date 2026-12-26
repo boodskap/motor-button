@@ -1,0 +1,238 @@
+{
+ "model": "model.json",
+ "out": "docs/images",
+ "looks": {
+  "cradle": "blue",
+  "stop_cap": "red",
+  "start_cap": "green",
+  "stop_bridge": "teal",
+  "start_bridge": "teal",
+  "stop_switch": "dark",
+  "start_switch": "dark",
+  "led_runs": "#3fae4a",
+  "led_off": "amber",
+  "led_check": "red",
+  "battery": "lipo",
+  "buzzer": "black",
+  "side_screws": "steel",
+  "back_side_screws": "steel",
+  "stop_bridge_screws": "steel",
+  "start_bridge_screws": "steel",
+  "board": "pcb",
+  "battery_socket": "cream",
+  "xiao": "dark",
+  "lora": "black",
+  "board_screws": "steel"
+ },
+ "cutaway": {
+  "cut": [
+   "cradle",
+   "tub",
+   "lid",
+   "stop_cap",
+   "start_cap",
+   "stop_bridge",
+   "start_bridge"
+  ],
+  "hide": [
+   "side_screws",
+   "stop_bridge_screws",
+   "start_bridge_screws",
+   "board_screws"
+  ],
+  "plane": {
+   "axis": "y",
+   "at": 0,
+   "remove": "-"
+  },
+  "view": [
+   0.15,
+   -1,
+   0.5
+  ],
+  "scene": [
+   {
+    "name": "shelf",
+    "box": [
+     190,
+     90,
+     6
+    ],
+    "at": [
+     0,
+     0,
+     -3
+    ],
+    "look": "wood"
+   }
+  ],
+  "labels": {
+   "stop_cap": [
+    "STOP",
+    "acts at once",
+    "l"
+   ],
+   "start_cap": [
+    "START",
+    "hold for 2 seconds"
+   ],
+   "led_runs": [
+    "Lights",
+    "what the motor really does",
+    "r"
+   ],
+   "stop_switch": [
+    "Push switch",
+    "clicks under the button",
+    "l"
+   ],
+   "battery": [
+    "LiPo battery",
+    "charges by USB",
+    "l"
+   ],
+   "cradle": [
+    "Cradle",
+    "lift the remote out",
+    "r"
+   ],
+   "buzzer": [
+    "Buzzer",
+    "warns if a stop fails",
+    "l"
+   ],
+   "lora": [
+    "Circuit board + LoRa",
+    "talks to the receiver",
+    "r"
+   ]
+  }
+ },
+ "exploded": {
+  "rows": [
+   [
+    "lid",
+    "led_runs",
+    "led_off",
+    "led_check"
+   ],
+   [
+    "stop_cap",
+    "start_cap"
+   ],
+   [
+    "stop_switch",
+    "start_switch"
+   ],
+   [
+    "stop_bridge",
+    "start_bridge"
+   ],
+   [
+    "stop_bridge_screws",
+    "start_bridge_screws"
+   ],
+   [
+    "xiao",
+    "lora",
+    "battery_socket",
+    "buzzer"
+   ],
+   [
+    "board_screws"
+   ],
+   [
+    "battery",
+    "board"
+   ],
+   [
+    "side_screws",
+    "tub",
+    "back_side_screws"
+   ],
+   "cradle"
+  ],
+  "labels": {
+   "lid": [
+    "Lid",
+    "printed",
+    "l"
+   ],
+   "led_runs": [
+    "Three LEDs, 3 mm",
+    "green, yellow, red",
+    "r"
+   ],
+   "stop_cap": [
+    "STOP button",
+    "printed in red",
+    "l"
+   ],
+   "start_cap": [
+    "START button",
+    "printed in green",
+    "r"
+   ],
+   "stop_switch": [
+    "Push switches",
+    "12 \u00d7 12 \u00d7 7.3 mm, 2 pieces",
+    "l"
+   ],
+   "stop_bridge": [
+    "Bridges",
+    "printed, 2 pieces",
+    "l"
+   ],
+   "start_bridge_screws": [
+    "Bridge screws",
+    "M2.5 \u00d7 8 mm, 8 pieces",
+    "r"
+   ],
+   "buzzer": [
+    "Buzzer",
+    "active, 3 V, 12 mm",
+    "l"
+   ],
+   "xiao": [
+    "XIAO nRF52840",
+    "from the Seeed kit",
+    "r"
+   ],
+   "lora": [
+    "LoRa radio board",
+    "Wio-SX1262, 865 MHz",
+    "r"
+   ],
+   "board_screws": [
+    "Board screws",
+    "M2 \u00d7 5 mm, 2 pieces",
+    "r"
+   ],
+   "battery": [
+    "LiPo battery",
+    "103450, 1800 mAh, protected",
+    "l"
+   ],
+   "board": [
+    "Circuit board",
+    "hardware/pcb",
+    "r"
+   ],
+   "side_screws": [
+    "Lid screws",
+    "M2.5 \u00d7 8 mm, 6 pieces",
+    "l"
+   ],
+   "tub": [
+    "Case",
+    "printed",
+    "r"
+   ],
+   "cradle": [
+    "Cradle",
+    "printed",
+    "r"
+   ]
+  }
+ }
+}

@@ -1,0 +1,13 @@
+partdown 3
+part "Buzzer" {
+  bought
+  designation "Active buzzer, 3 V, 12 mm, 9.5 mm high, pins 7.6 mm apart"
+  mass 2 g
+  color "#26282b"
+  // rough: usual size, measure yours
+  sketch plan on xy { body = circle(d: 12 mm) }
+  body = extrude(plan, 9.5 mm)
+  sketch port_plan on body.top { port = circle(d: 2 mm) }
+  port = cut(port_plan, depth: 1 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

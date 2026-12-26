@@ -1,0 +1,17 @@
+partdown 3
+part "Circuit board" {
+  bought
+  designation "Motor button board, hardware/pcb, 46 x 37.2 x 1.6 mm"
+  mass 5 g
+  color "#1f5a3c"
+  // Outline and holes from hardware/pcb/board.py. The small parts are left out
+  sketch plan on xy { outline = rect(46 mm, 37.2 mm, center: [28.2 mm, 0], corner: 2 mm) }
+  body = extrude(plan, 1.6 mm)
+  screws = hole(body.top, at: [[8.2 mm, 15.6 mm, 1.6 mm], [8.2 mm, -15.6 mm, 1.6 mm]], d: 2.2 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame screw_places = axis(screws, at: body.top)
+  frame socket_at = place(origin: [10 mm, -8.6 mm, 1.6 mm], z: [0, 0, 1])
+  frame buzzer_at = place(origin: [20.5 mm, 0, 1.6 mm], z: [0, 0, 1])
+  frame xiao_at = place(origin: [39.3 mm, 9.3 mm, 1.6 mm], z: [0, 0, 1])
+  frame lora_at = place(origin: [39.3 mm, -9.3 mm, 1.6 mm], z: [0, 0, 1])
+}
